@@ -1,0 +1,299 @@
+﻿@{
+	ViewData["Title"] = "Projects";
+}
+<div id="projects" class="page">
+    <div class="page-header">
+        <h1>Projects</h1>
+        <button type="button" class="btn-special" data-type="modal" data-target="#add-project-modal">
+            <i class="fa-solid fa-plus"></i>
+            <span>Add Project</span>
+        </button>
+    </div>
+    <section class="project-list">
+        <div class="project card" data-project-id="1">
+            <div class="card-header">
+                <div class="project-image">
+                    <img src="/images/logotype/Upload image.svg" alt="template project">
+                </div>
+                <h6 class="project-name">Website Redesign</h6>
+                <span class="client-name">GitLab Inc.</span>
+                <div id="project-actions-container">
+                    <button type="button" data-type="dropdown" data-target="#project-dropdown-1" class="btn-action">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </button>
+                    <div id="project-dropdown-1" class="dropdown">
+                        <div class="dropdown-body">
+                            <nav class="dropdown-actions">
+                                <button data-type="modal" data-target="#edit-project-modal" class="dropdown-action">
+                                    <i class="fa-solid fa-right-from-bracket"></i>
+                                    <span>Edit</span>
+                                </button>
+                            </nav>
+                            <div class="divider"></div>
+                            <nav class="dropdown-actions">
+                                <a class="dropdown-action delete" href="#">
+                                    <i class="fa-solid fa-trash"></i>
+                                    <span>Delete Project</span>
+                                </a>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <p>It is necessary to develop a website redesign in a corporate style.</p>
+            </div>
+        </div>
+
+        <div class="project card" data-project-id="2">
+            <div class="card-header">
+                <div class="project-image">
+                    <img src="/images/logotype/Upload image.svg" alt="template project">
+                </div>
+                <h6 class="project-name">Landing Page</h6>
+                <span class="client-name">Bitbucket, Inc.</span>
+                <div id="project-actions-container">
+                    <button type="button" data-type="dropdown" data-target="#project-dropdown-2" class="btn-action">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </button>
+                    <div id="project-dropdown-2" class="dropdown">
+                        <div class="dropdown-body">
+                            <nav class="dropdown-actions">
+                                <a class="dropdown-action" href="#">
+                                    <i class="fa-solid fa-right-from-bracket"></i>
+                                    <span>Edit</span>
+                                </a>
+                            </nav>
+                            <div class="divider"></div>
+                            <nav class="dropdown-actions">
+                                <a class="dropdown-action delete" href="#">
+                                    <i class="fa-solid fa-trash"></i>
+                                    <span>Delete Project</span>
+                                </a>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <p>It is necessary to create a landing together with the development of design.</p>
+            </div>
+        </div>
+
+        <div class="project card" data-project-id="3">
+            <div class="card-header">
+                <div class="project-image">
+                    <img src="/images/logotype/Upload image.svg" alt="template project">
+                </div>
+                <h6 class="project-name">Parser development</h6>
+                <span class="client-name">Driverway, Inc.</span>
+                <div id="project-actions-container">
+                    <button type="button" data-type="dropdown" data-target="#project-dropdown-3" class="btn-action">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </button>
+                    <div id="project-dropdown-3" class="dropdown">
+                        <div class="dropdown-body">
+                            <nav class="dropdown-actions">
+                                <a class="dropdown-action" href="#">
+                                    <i class="fa-solid fa-right-from-bracket"></i>
+                                    <span>Edit</span>
+                                </a>
+                            </nav>
+                            <div class="divider"></div>
+                            <nav class="dropdown-actions">
+                                <a class="dropdown-action delete" href="#">
+                                    <i class="fa-solid fa-trash"></i>
+                                    <span>Delete Project</span>
+                                </a>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <p>It is necessary to develop a ticket site parser in python.</p>
+            </div>
+        </div>
+
+        <div class="project card" data-project-id="4">
+            <div class="card-header">
+                <div class="project-image">
+                    <img src="/images/logotype/Upload image.svg" alt="template project">
+                </div>
+                <h6 class="project-name">App Development</h6>
+                <span class="client-name">Slack Technologies, Inc.</span>
+                <div id="project-actions-container">
+                    <button type="button" data-type="dropdown" data-target="#project-dropdown-4" class="btn-action">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </button>
+                    <div id="project-dropdown-4" class="dropdown">
+                        <div class="dropdown-body">
+                            <nav class="dropdown-actions">
+                                <a class="dropdown-action" href="#">
+                                    <i class="fa-solid fa-right-from-bracket"></i>
+                                    <span>Edit</span>
+                                </a>
+                            </nav>
+                            <div class="divider"></div>
+                            <nav class="dropdown-actions">
+                                <a class="dropdown-action delete" href="#">
+                                    <i class="fa-solid fa-trash"></i>
+                                    <span>Delete Project</span>
+                                </a>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <p>Create a mobile application on iOS and Android devices.</p>
+            </div>
+        </div>
+
+        <div class="project card" data-project-id="5">
+            <div class="card-header">
+                <div class="project-image">
+                    <img src="/images/logotype/Upload image.svg" alt="template project">
+                </div>
+                <h6 class="project-name">App Development</h6>
+                <span class="client-name">Google, Inc.</span>
+                <div id="project-actions-container">
+                    <button type="button" data-type="dropdown" data-target="#project-dropdown-5" class="btn-action">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </button>
+                    <div id="project-dropdown-5" class="dropdown">
+                        <div class="dropdown-body">
+                            <nav class="dropdown-actions">
+                                <a class="dropdown-action" href="#">
+                                    <i class="fa-solid fa-right-from-bracket"></i>
+                                    <span>Edit</span>
+                                </a>
+                            </nav>
+                            <div class="divider"></div>
+                            <nav class="dropdown-actions">
+                                <a class="dropdown-action delete" href="#">
+                                    <i class="fa-solid fa-trash"></i>
+                                    <span>Delete Project</span>
+                                </a>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <p>Create a mobile application on iOS and Android devices.</p>
+            </div>
+        </div>
+
+        <div class="project card" data-project-id="6">
+            <div class="card-header">
+                <div class="project-image">
+                    <img src="/images/logotype/Upload image.svg" alt="template project">
+                </div>
+                <h6 class="project-name">Admin Dashboard</h6>
+                <span class="client-name">ArtTemplate, Inc.</span>
+                <div id="project-actions-container">
+                    <button type="button" data-type="dropdown" data-target="#project-dropdown-6" class="btn-action">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </button>
+                    <div id="project-dropdown-6" class="dropdown">
+                        <div class="dropdown-body">
+                            <nav class="dropdown-actions">
+                                <a class="dropdown-action" href="#">
+                                    <i class="fa-solid fa-right-from-bracket"></i>
+                                    <span>Edit</span>
+                                </a>
+                            </nav>
+                            <div class="divider"></div>
+                            <nav class="dropdown-actions">
+                                <a class="dropdown-action delete" href="#">
+                                    <i class="fa-solid fa-trash"></i>
+                                    <span>Delete Project</span>
+                                </a>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <p>Necessary to create Admin Dashboard on Angular 9.</p>
+            </div>
+        </div>
+
+        <div class="project card" data-project-id="7">
+            <div class="card-header">
+                <div class="project-image">
+                    <img src="/images/logotype/Upload image.svg" alt="template project">
+                </div>
+                <h6 class="project-name">Web App on Vue.js</h6>
+                <span class="client-name">ArtTemplate, Inc.</span>
+                <div id="project-actions-container">
+                    <button type="button" data-type="dropdown" data-target="#project-dropdown-7" class="btn-action">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </button>
+                    <div id="project-dropdown-7" class="dropdown">
+                        <div class="dropdown-body">
+                            <nav class="dropdown-actions">
+                                <a class="dropdown-action" href="#">
+                                    <i class="fa-solid fa-right-from-bracket"></i>
+                                    <span>Edit</span>
+                                </a>
+                            </nav>
+                            <div class="divider"></div>
+                            <nav class="dropdown-actions">
+                                <a class="dropdown-action delete" href="#">
+                                    <i class="fa-solid fa-trash"></i>
+                                    <span>Delete Project</span>
+                                </a>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <p>It is necessary to develop a web app on the framework Vue.js</p>
+            </div>
+        </div>
+
+
+        <div class="project card" data-project-id="8">
+            <div class="card-header">
+                <div class="project-image">
+                    <img src="/images/logotype/Upload image.svg" alt="template project">
+                </div>
+                <h6 class="project-name">App Development</h6>
+                <span class="client-name">Facebook, Inc.</span>
+                <div id="project-actions-container">
+                    <button type="button" data-type="dropdown" data-target="#project-dropdown-8" class="btn-action">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </button>
+                    <div id="project-dropdown-8" class="dropdown">
+                        <div class="dropdown-body">
+                            <nav class="dropdown-actions">
+                                <a class="dropdown-action" href="#">
+                                    <i class="fa-solid fa-right-from-bracket"></i>
+                                    <span>Edit</span>
+                                </a>
+                            </nav>
+                            <div class="divider"></div>
+                            <nav class="dropdown-actions">
+                                <a class="dropdown-action delete" href="#">
+                                    <i class="fa-solid fa-trash"></i>
+                                    <span>Delete Project</span>
+                                </a>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <p>Create a mobile application on iOS and Android devices.</p>
+            </div>
+        </div>
+
+    </section>
+</div>
+
+@await Html.PartialAsync("Modals/_AddProjectModalPartial")
+@await Html.PartialAsync("Modals/_EditProjectModalPartial")
+

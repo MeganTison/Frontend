@@ -1,0 +1,18 @@
+﻿<aside id="sidebar">
+    <section class="logotype">
+        <a href="@Url.Content("~/")>
+            <img src="/images/logotype/Logo.svg" alt="alpha">
+            <span>alpha</span>
+        </a>
+    </section>
+    <nav class="nav-links">
+        <a asp-controller="Projects" asp-action="Index" class="nav-link @(Context.Request.Path.Value!.StartsWith("/admin/projects") ? "active" : "")">
+            <i class="fa-solid fa-briefcase"></i>
+            <span>Projects</span>
+        </a>
+        <a href="projects.htm" class="nav-link active">
+            <i class="fa-solid fa-briefcase"></i>
+            <span>Projects</span>
+        </a>
+    </nav>
+</aside>
